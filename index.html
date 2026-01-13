@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cascading Effect in CSS</title>
+
+    
+    <style>
+    
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+
+        
+        .highlight {
+            color: green;
+        }
+
+        
+        #special {
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Cascading Effect in CSS</h1>
+
+    
+    <p>
+        This paragraph is blue because of the internal CSS rule.
+    </p>
+
+
+    <p class="highlight">
+        This paragraph is green because class selectors override element selectors.
+    </p>
+
+    
+    <p id="special" class="highlight">
+        This paragraph is purple because ID selectors have higher priority.
+    </p>
+
+    
+    <p id="special" class="highlight" style="color: red;">
+        This paragraph is red because inline styles have the highest priority.
+    </p>
+
+</body>
+</html>
